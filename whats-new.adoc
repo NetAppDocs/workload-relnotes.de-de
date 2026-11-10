@@ -748,19 +748,3 @@ Es besteht die Möglichkeit, verschiedene Kostenkomponenten für den Betrieb von
 ==== Neues Onboarding Erlebnis für Anmeldeinformationen und Links
 
 Workload Factory verbessert das Onboarding-Erlebnis für Anmeldeinformationen und Links und erleichtert so den Einstieg. Nach der Erstellung Ihres Kontos und der Anmeldung kann in einer beliebigen Workload-Kachel, zum Beispiel *Storage*, *Get started* ausgewählt werden, und auf der nächsten Seite erfolgt die schrittweise Anleitung durch den Einrichtungsprozess.
-
-
-
-[[11-august-2026]]
-== 11. August 2026
-
-
-
-[[amazon-fsx-for-netapp-ontap]]
-=== Amazon FSX für NetApp ONTAP
-
-
-
-==== Im Volumes Explorer verfügbare Volume Aktionen
-
-Alle Volume-Aktionen sind direkt im Volumes Explorer für ein oder mehrere Volumes verfügbar. Dies ermöglicht eine schnellere Durchführung von Vorgängen auf Volume-Ebene. Zu den Volume-Aktionen gehören das Ändern von Volume-Einstellungen, das Verwalten von Snapshots und weitere Aufgaben, ohne den Volumes Explorer verlassen zu müssen. Diese Aktionen sind auch über die Registerkarte „Volumes“ in der FSx for ONTAP Dateisystemübersicht zugänglich.
