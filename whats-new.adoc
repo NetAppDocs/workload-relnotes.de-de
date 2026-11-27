@@ -96,6 +96,35 @@ link:https://docs.netapp.com/us-en/workload-setup-admin/create-link.html["Inform
 
 
 
+[[eda-workloads]]
+=== EDA-Workloads
+
+
+
+==== Volumes für die automatische KI-Analyse verfolgen
+
+Sie können Volumes für die automatische KI-Analyse markieren, sobald ein Latenzproblem erkannt wird. Die Analyseergebnisse werden 72 Stunden lang gespeichert und in Benachrichtigungs-E-Mails aufgenommen, sodass Sie die Ursache überprüfen können, ohne die Analyse selbst durchführen zu müssen.
+
+link:https://docs.netapp.com/us-en/workload-eda/task-analyze-latency-issues.html["Informationen zur Analyse von Latenzproblemen"^].
+
+
+
+==== Klarere Erklärungen der zugrunde liegenden Ursachen in der KI-Analyse
+
+Mithilfe von KI-Analysen lässt sich die Ursache eines Latenzereignisses genauer ermitteln. Die Analyse prüft Probleme im Zusammenhang mit FlexCache, Kapazitätspools und Dateisystemen sowie Durchsatz- und IOPS-Grenzwerten, hoher SSD-Auslastung, Schreibsättigung und anderen Volumes, die dieselben Ressourcen nutzen.
+
+link:https://docs.netapp.com/us-en/workload-eda/task-analyze-latency-issues.html["Informationen zur Analyse von Latenzproblemen"^].
+
+
+
+==== Die Ergebnisse der Latenzanalyse werden 72 Stunden lang gespeichert
+
+Die Ergebnisse der Latenzanalyse sind nun in der Benutzeroberfläche 72 Stunden statt 24 Stunden lang verfügbar, sodass Sie eine frühere Analyse eines Volumens einsehen können.
+
+link:https://docs.netapp.com/us-en/workload-eda/task-analyze-latency-issues.html["Informationen zur Analyse von Latenzproblemen"^].
+
+
+
 [[02-november-2026]]
 == 02. November 2026
 
