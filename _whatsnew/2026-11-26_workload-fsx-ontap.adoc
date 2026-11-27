@@ -1,0 +1,55 @@
+= Neue Empfehlungen für Name Services von storage VM
+:allow-uri-read: 
+
+
+
+
+[[new-recommendations-for-storage-vm-name-services]]
+=== Neue Empfehlungen für Name Services von storage VM
+
+Workload Factory enthält nun in der Well-Architected-Analyse die folgenden Empfehlungen für Name Services von Storage VMs:
+
+*DNS- und LDAP-Serverredundanz*: Es wird empfohlen, mindestens zwei DNS-Server auf Storage VMs, die DNS verwenden, und mindestens zwei LDAP-Server auf Storage VMs, die LDAP verwenden, einzusetzen. Der Ausfall eines einzelnen Servers kann die Namensauflösung, die Domänenauthentifizierung oder den NFS-Zugriff blockieren.
+
+
+
+[[volumes-explorer-enhancements]]
+=== Verbesserungen im Volumes Explorer
+
+
+
+==== Neue Spalten der Tabelle „Volumes explorer“
+
+Die Tabelle „Volumes explorer“ enthält die folgenden neuen Spalten:
+
+* *Logisch belegter Speicherplatz*: zeigt den Speicherplatz an, den Clients als belegt sehen, vor den Einsparungen durch Storage-Effizienz. Diese Spalte wird standardmäßig angezeigt.
+* *Verbindungspfad*: zeigt den Verbindungspfad für ein Volume an.
+
+
+
+
+==== Mountpunkte im Volumes explorer managen
+
+Sie können jetzt direkt im Volumes explorer managen, wo Volumes in einem Storage VM Namespace eingehängt werden. Über *Manage mount points* im Menü *Advanced* eines Volumes wird der Storage VM Namespace als Baum angezeigt; anschließend kann der Einbindungspunkt (Verbindungspfad) für das Volume eingehängt, ausgehängt oder geändert werden. Workload Factory prüft Abhängigkeiten, bevor ein Volume ausgehängt wird. Ein Volume, unter dem andere Volumes eingehängt sind, kann nicht ausgehängt werden, und es wird eine Warnung angezeigt, wenn das Volume SMB Freigaben hat.
+
+link:https://docs.netapp.com/us-en/workload-fsx-ontap/manage-volume-settings.html["Informationen zum Managen von Mount-Punkten"]
+
+
+
+==== Verschachtelte Verbindungspfade für neue Volumes
+
+Beim Erstellen eines Volumes kann nun im Abschnitt *Erweiterte Konfiguration* ein verschachtelter Verbindungspfad wie  `/test1/test2` eingegeben werden.
+
+link:https://docs.netapp.com/us-en/workload-fsx-ontap/create-volume.html["Informationen zum Erstellen eines Volumens"] === Benutzerdefinierte Regeln Benutzerdefinierte Regeln, die unter *Well-architected* > *Benutzerdefinierte Regeln* verfügbar sind, ermöglichen das Starten einer Regel aus einer Well-architected Konfiguration sowie den Erhalt einer Benachrichtigung, wenn ein geplanter Lauf abgeschlossen ist.
+
+
+
+==== Anpassen einer gut strukturierten Konfiguration als benutzerdefinierte Regel
+
+Sie können eine benutzerdefinierte Regel ausgehend von einer nach bewährten Architekturprinzipien aufgebauten Konfiguration erstellen, sodass Sie Ihren eigenen Schwellenwert oder Geltungsbereich anwenden können, während die ursprüngliche Best Practice bestehen bleibt. Workload Factory öffnet benutzerdefinierte Regeln mit einem bearbeitbaren Prompt auf Grundlage dieser Konfiguration. Die Regel beginnt als Entwurf, und ihre Beschreibung gibt an, auf welcher Konfiguration sie basiert. link:https://docs.netapp.com/us-en/workload-fsx-ontap/improve-configurations.html["Weitere Informationen zur Anpassung einer gut strukturierten Konfiguration"]
+
+
+
+==== Benachrichtigungen für geplante Ausführungen benutzerdefinierter Regeln
+
+Bei einer geplanten benutzerdefinierten Regel lassen sich Benachrichtigungen aktivieren, sodass Ergebnisse ohne Anmeldung bei Workload Factory verfügbar sind. Benachrichtigungen können nach jedem geplanten Lauf oder nur bei einem fehlgeschlagenen oder teilweise erfolgreichen Lauf empfangen werden. Die Benachrichtigungen werden über die von Ihnen bereits eingerichteten Kanäle gesendet. Manuelle Tests senden keine Benachrichtigungen. link:https://docs.netapp.com/us-en/workload-fsx-ontap/manage-custom-rules.html["Weitere Informationen zu Benachrichtigungen für geplante benutzerdefinierte Regeln"]
