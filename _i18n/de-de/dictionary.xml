@@ -35,22 +35,6 @@
   <block id="2bc4b4a88d694b207aacb90573eb4b7f" category="doc">EDA-Workloads</block>
   <block id="48dc51848c127d267cdd7ab1bcd0fe5e" category="inline-link-macro">Informationen zur Verwaltung von KI-Funktionen</block>
   <block id="8d20116cd01bc3ce31dae628497af0dc" category="paragraph"><block ref="8d20116cd01bc3ce31dae628497af0dc" category="inline-link-macro-rx"></block></block>
-  <block id="8d8c52a0c2cdf249c1bf6acdbd825469" category="doc">Neues Onboarding Erlebnis für Anmeldeinformationen und Links</block>
-  <block id="4f9abf683fceb68d04e55eccea1aef30" category="paragraph">Workload Factory verbessert das Onboarding-Erlebnis für Anmeldeinformationen und Links und erleichtert so den Einstieg. Nach der Erstellung Ihres Kontos und der Anmeldung kann in einer beliebigen Workload-Kachel, zum Beispiel *Storage*, *Get started* ausgewählt werden, und auf der nächsten Seite erfolgt die schrittweise Anleitung durch den Einrichtungsprozess.</block>
-  <block id="1641126472d40ab162e3acf05ac611ba" category="section-title">30. August 2026</block>
-  <block id="c329a6ebc8c0891e88889203e3e31c39" category="doc">Linkerstellung ist auf der Seite „Links“ verfügbar.</block>
-  <block id="ef8e743556b96fe2947729361cb5835f" category="paragraph">Es ist jetzt möglich, Links direkt von der Seite „Links“ im Menü „Administration“ zu erstellen, zusätzlich zur FSx for ONTAP Inventarseite und der Dateisystemübersichtsseite.</block>
-  <block id="b65fab1584e1a15fb6cd01b1fb573a1f" category="inline-link-macro">Weitere Informationen zum Erstellen von Links</block>
-  <block id="619b54ce9e8c031c19256b4d8d750363" category="doc">Aktualisierung des Sparrechners</block>
-  <block id="e5dcb68e9a92c735dc0967956647bc80" category="paragraph">Es besteht die Möglichkeit, verschiedene Kostenkomponenten für den Betrieb von Microsoft SQL Server Workloads wie Storage, Compute, SQL-Lizenz, Snapshots und Klone für Ihre Datenbank-Workloads auf FSx for ONTAP File Systemen mit Elastic Block Store (EBS), FSx for Windows File Server und On-Premises Storage zu vergleichen, wobei ausschließlich Ansichts-, Planungs- und Analyseberechtigungen erforderlich sind.</block>
-  <block id="fa97573f07318758714d48498eeb8beb" category="inline-link-macro">Einsparungen für Datenbank Workloads erkunden</block>
-  <block id="99e479d341973e05fca0c15ab9ffdad2" category="list-text"><block ref="99e479d341973e05fca0c15ab9ffdad2" category="inline-link-macro-rx"></block></block>
-  <block id="a5ca0e96d815aa95d08fcc15e4dee05c" category="inline-link-macro">Berechtigungen für Datenbank-Workloads</block>
-  <block id="6c371a91504dc6f98ab6ece596f7ab2f" category="list-text"><block ref="6c371a91504dc6f98ab6ece596f7ab2f" category="inline-link-macro-rx"></block></block>
-  <block id="c82db17d9640cb358a39977100613e95" category="section-title">Workload-Identifizierung</block>
-  <block id="9c2440b961ba52df8467b29a146f98ba" category="list-text">Workload Factory identifiziert jetzt Workloads für Hosts, die mit FSx for ONTAP Storage verbunden sind, der in einer anderen Region bereitgestellt wird.</block>
-  <block id="c48db719590b6821db48e6238f4be1c4" category="list-text">Die verbesserte Logik zur Erkennung von Arbeitslasten erkennt nun zusätzliche Arbeitslasttypen und verbessert die Genauigkeit der Ergebnisse.</block>
-  <block id="5755a9e38430cc58eec03f6a091d949b" category="paragraph"><block ref="3b334f327ff595e44f743e1d47e519c8" category="inline-link-macro-rx"></block>.</block>
   <block id="08b543f700a568688a9f78d874d0ce8b" category="doc">Verbesserte Benachrichtigungen zur SSD-Kapazität</block>
   <block id="f37e9239265205bdf39af7b4def6f75a" category="paragraph">Benachrichtigungen zum SSD Kapazitätsmanagement enthalten jetzt detaillierte Fehlermeldungen zur Fehlerbehebung bei Automatisierungsfehlern. Benachrichtigungen werden bei erfolgreichen Kapazitätserhöhungen, Fehlern bei Erhöhungsvorgängen, fehlgeschlagenen Kapazitätsprüfungen, Schwellenwertwarnungen und Empfehlungen gesendet. Die Fehlerdetails enthalten spezifische Fehlerursachen wie fehlende Berechtigungen, laufende gleichzeitige Aktualisierungen, AWS Cooldown-Zeiten oder Probleme beim Abrufen von CloudWatch Metriken.</block>
   <block id="4a3354724a06bbb8040fa512f39a5e07" category="inline-link-macro">Informationen zum SSD Kapazitätsmanagement</block>
@@ -312,4 +296,28 @@
   <block id="5d5ae6579cd363d7050ca9ed9dc36998" category="paragraph">Mithilfe von KI-Analysen lässt sich die Ursache eines Latenzereignisses genauer ermitteln. Die Analyse prüft Probleme im Zusammenhang mit FlexCache, Kapazitätspools und Dateisystemen sowie Durchsatz- und IOPS-Grenzwerten, hoher SSD-Auslastung, Schreibsättigung und anderen Volumes, die dieselben Ressourcen nutzen.</block>
   <block id="d8b3a98e16ebd6e698fb6c48570112ff" category="section-title">Die Ergebnisse der Latenzanalyse werden 72 Stunden lang gespeichert</block>
   <block id="d880e6876de7da75b637df83143f9c3e" category="paragraph">Die Ergebnisse der Latenzanalyse sind nun in der Benutzeroberfläche 72 Stunden statt 24 Stunden lang verfügbar, sodass Sie eine frühere Analyse eines Volumens einsehen können.</block>
+  <block id="04556c74f7c9223762decef63608883b" category="paragraph">Workload Factory umfasst jetzt die folgenden Verbesserungen im gut strukturierten Dashboard.</block>
+  <block id="5f925015e75fbb7dfa6778590f6c2651" category="section-title">Neue Empfehlungen für SAP HANA-Workloads in der Well-Architected-Analyse</block>
+  <block id="b66bbfdd4fd7623cce53abe60540ab2d" category="paragraph">Workload Factory umfasst nun die folgenden SAP HANA Konfigurationen in der well-architected analysis für FSx for ONTAP Dateisysteme:</block>
+  <block id="a9dadee45008213cf46f2ae95986bc53" category="list-text">*Ransomware-Schutz für SAP HANA*: Es wird empfohlen, NetApp Autonomous Ransomware Protection mit KI (ARP/AI) auf SAP HANA-Daten- und Protokollvolumes zu deaktivieren und diese mit SnapCenter manipulationssicheren Snapshots zu schützen.</block>
+  <block id="6ce582d8626348b1afa470ace6bc913e" category="list-text">*Single Availability Zone Deployment*: Es empfiehlt sich, SAP HANA-Daten- und Protokollvolumes auf einem Single-AZ-Dateisystem zu platzieren.</block>
+  <block id="ca2a819177ef3610833633b5c443a33b" category="list-text">*Dedizierte Storage VM für SAP HANA*: Empfohlen wird die Verwendung einer dedizierten Storage VM für SAP HANA.</block>
+  <block id="192cf1f946aed764b0857ea164462db6" category="list-text">*Separate Storage VMs für Daten- und Protokollvolumes*: SAP HANA-Daten- und Protokollvolumes sollten über separate Storage VMs bereitgestellt werden.</block>
+  <block id="6942f5deb33a61e29122849499927a3d" category="list-text">*Dedizierte Volumes*: sieht separate SAP HANA-Daten-, Protokoll- und gemeinsam genutzte Volumes vor.</block>
+  <block id="30e741198e4627f443dcd17c2f527c4d" category="list-text">*Volume-Stil*: empfiehlt FlexVol Volumes für SAP HANA-Daten-, Log- und gemeinsam genutzte Volumes.</block>
+  <block id="d875632931b9181d397027c5144052d9" category="list-text">*NFS TCP maximale Übertragungsgröße*: Empfohlen wird, die maximale NFS TCP-Übertragungsgröße auf Storage-VMs, die SAP HANA bereitstellen, auf 262144 festzulegen.</block>
+  <block id="49eae458882854ffbf45ad02f095857f" category="list-text">*Subnetzplatzierung*: Es wird empfohlen, die EC2-Instanz, auf der SAP HANA ausgeführt wird, im selben Subnetz wie das Dateisystem bereitzustellen, das die SAP HANA-Volumes enthält.</block>
+  <block id="5487556f3fbe61724ff97f80026ed8e5" category="list-text">*Anwendungskonsistente Snapshots*: Zum Schutz von SAP HANA-Datenvolumes wird das Plug-in für SAP HANA von SnapCenter oder SAP HANA-Datensnapshots empfohlen.</block>
+  <block id="00a8ca917beb03526b07434f6c0fb254" category="list-text">*Cold data tiering*: empfiehlt die Tiering-Richtlinie "None" für SAP HANA-Daten-, Protokoll- und gemeinsam genutzte Volumes, damit aktive Datenbankdaten auf Hochleistungs-Storage verbleiben.</block>
+  <block id="ca101be566f8341257f265f448aad86e" category="section-title">Neue Empfehlungen für Kubernetes-Workloads in der Well-Architected-Analyse</block>
+  <block id="658fe045b0eab317fea6ceeedf1139cf" category="paragraph">Workload Factory umfasst jetzt die folgenden Kubernetes-Konfigurationen in der Well-Architected-Analyse für FSx for ONTAP Dateisysteme:</block>
+  <block id="47d669050bd59ccea09fc812a18f329c" category="list-text">*Ablauf des Snapshots*: empfiehlt das Löschen des VolumeSnapshot in Kubernetes, damit Kubernetes und der Storage synchron bleiben.</block>
+  <block id="2c5a57c478ee9a3897628f46d27e8a50" category="list-text">*Inaktive NAS-Volumes* und *inaktive Blockgeräte*: empfiehlt, die Daten im Capacity Pool-Tier zu archivieren oder die persistenten Volumes in Kubernetes zu entfernen.</block>
+  <block id="c2723574b7b24efce94ae55a9ff04b0b" category="list-text">*Trident für persistente Kubernetes Volumes verwenden*: Es wird empfohlen, persistente Kubernetes Volumes mit NetApp Trident zu provisionieren, damit Kubernetes den gesamten Volume-Lebenszyklus verwaltet.</block>
+  <block id="73d86c57454e8b8e4b09057f5ad3e330" category="list-text">*Trident Provisionierungsmodell*: Für große Kubernetes-Umgebungen wird die Verwendung der Trident NAS Economy Provisionierung empfohlen.</block>
+  <block id="6e03059b15eab2e3b00b1152cf9c68c3" category="list-text">*Volume-Anzahl*: empfiehlt, die Anzahl der Volumes auf einem Dateisystem zu reduzieren, bevor das Volume-Limit erreicht wird, damit Kubernetes nach Erreichen des Limits neue persistente Volumes erstellen kann.</block>
+  <block id="6ce18c9c7aa181cdb8b92986f3958778" category="list-text">*Kapazitätsreserve des Volumes*: Für Volumes, die Kubernetes Persistent Volumes unterstützen, wird empfohlen, den Persistent Volume Claim zu erweitern oder eine Trident _Autogrow Policy_ zu verwenden, anstatt die Größe des Volumes zu ändern. Der Schwellenwert von 80 % bleibt unverändert.</block>
+  <block id="b6af150d5d6c3f82f920761fd66f2565" category="inline-link-macro">Weitere Informationen zur Well-Architected-Analyse.</block>
+  <block id="8e4dacfb945c258df13bc60bbad7d217" category="paragraph"><block ref="8e4dacfb945c258df13bc60bbad7d217" category="inline-link-macro-rx"></block></block>
+  <block id="c0fdb6f406322afcc6afc64d24f54e27" category="section-title">27. November 2026</block>
 </blocks>

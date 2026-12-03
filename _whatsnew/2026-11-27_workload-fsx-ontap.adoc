@@ -1,0 +1,44 @@
+= Gut konzipierte Dashboard-Erweiterungen
+:allow-uri-read: 
+
+
+
+
+[[well-architected-dashboard-enhancements]]
+=== Gut konzipierte Dashboard-Erweiterungen
+
+Workload Factory umfasst jetzt die folgenden Verbesserungen im gut strukturierten Dashboard.
+
+
+
+==== Neue Empfehlungen für SAP HANA-Workloads in der Well-Architected-Analyse
+
+Workload Factory umfasst nun die folgenden SAP HANA Konfigurationen in der well-architected analysis für FSx for ONTAP Dateisysteme:
+
+* *Ransomware-Schutz für SAP HANA*: Es wird empfohlen, NetApp Autonomous Ransomware Protection mit KI (ARP/AI) auf SAP HANA-Daten- und Protokollvolumes zu deaktivieren und diese mit SnapCenter manipulationssicheren Snapshots zu schützen.
+* *Single Availability Zone Deployment*: Es empfiehlt sich, SAP HANA-Daten- und Protokollvolumes auf einem Single-AZ-Dateisystem zu platzieren.
+* *Dedizierte Storage VM für SAP HANA*: Empfohlen wird die Verwendung einer dedizierten Storage VM für SAP HANA.
+* *Separate Storage VMs für Daten- und Protokollvolumes*: SAP HANA-Daten- und Protokollvolumes sollten über separate Storage VMs bereitgestellt werden.
+* *Dedizierte Volumes*: sieht separate SAP HANA-Daten-, Protokoll- und gemeinsam genutzte Volumes vor.
+* *Volume-Stil*: empfiehlt FlexVol Volumes für SAP HANA-Daten-, Log- und gemeinsam genutzte Volumes.
+* *NFS TCP maximale Übertragungsgröße*: Empfohlen wird, die maximale NFS TCP-Übertragungsgröße auf Storage-VMs, die SAP HANA bereitstellen, auf 262144 festzulegen.
+* *Subnetzplatzierung*: Es wird empfohlen, die EC2-Instanz, auf der SAP HANA ausgeführt wird, im selben Subnetz wie das Dateisystem bereitzustellen, das die SAP HANA-Volumes enthält.
+* *Anwendungskonsistente Snapshots*: Zum Schutz von SAP HANA-Datenvolumes wird das Plug-in für SAP HANA von SnapCenter oder SAP HANA-Datensnapshots empfohlen.
+* *Cold data tiering*: empfiehlt die Tiering-Richtlinie "None" für SAP HANA-Daten-, Protokoll- und gemeinsam genutzte Volumes, damit aktive Datenbankdaten auf Hochleistungs-Storage verbleiben.
+
+
+
+
+==== Neue Empfehlungen für Kubernetes-Workloads in der Well-Architected-Analyse
+
+Workload Factory umfasst jetzt die folgenden Kubernetes-Konfigurationen in der Well-Architected-Analyse für FSx for ONTAP Dateisysteme:
+
+* *Ablauf des Snapshots*: empfiehlt das Löschen des VolumeSnapshot in Kubernetes, damit Kubernetes und der Storage synchron bleiben.
+* *Inaktive NAS-Volumes* und *inaktive Blockgeräte*: empfiehlt, die Daten im Capacity Pool-Tier zu archivieren oder die persistenten Volumes in Kubernetes zu entfernen.
+* *Trident für persistente Kubernetes Volumes verwenden*: Es wird empfohlen, persistente Kubernetes Volumes mit NetApp Trident zu provisionieren, damit Kubernetes den gesamten Volume-Lebenszyklus verwaltet.
+* *Trident Provisionierungsmodell*: Für große Kubernetes-Umgebungen wird die Verwendung der Trident NAS Economy Provisionierung empfohlen.
+* *Volume-Anzahl*: empfiehlt, die Anzahl der Volumes auf einem Dateisystem zu reduzieren, bevor das Volume-Limit erreicht wird, damit Kubernetes nach Erreichen des Limits neue persistente Volumes erstellen kann.
+* *Kapazitätsreserve des Volumes*: Für Volumes, die Kubernetes Persistent Volumes unterstützen, wird empfohlen, den Persistent Volume Claim zu erweitern oder eine Trident _Autogrow Policy_ zu verwenden, anstatt die Größe des Volumes zu ändern. Der Schwellenwert von 80 % bleibt unverändert.
+
+
+link:https://docs.netapp.com/us-en/workload-fsx-ontap/configuration-analysis.html["Weitere Informationen zur Well-Architected-Analyse."]
